@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Brais 👋
 
-<!--
-**BraisByte/BraisByte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy un desarrollador en aprendizaje constante, centrado en crear proyectos prácticos y seguir mejorando cada día.
 
-Here are some ideas to get you started:
+## 🚀 Actualmente
+- Desarrollando proyectos en Java
+- Mejorando mi perfil profesional en GitHub
+- Aprendiendo a crear aplicaciones más completas y mejor presentadas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+- Java
+- Git
+- GitHub
+- HTML
+- CSS
+- JavaScript
+
+## 📌 Proyectos destacados
+- **GestorCartera** → aplicación para gestionar información financiera e inversiones
+- **WordleGame** → juego inspirado en Wordle desarrollado en Java
+- **Capital-Claro** → proyecto web con enfoque visual y corporativo
+
+## 🎯 Objetivo
+Seguir construyendo proyectos útiles, mejorar mi forma de programar y presentar mejor mi trabajo.
+
+## 📫 Contacto
+- GitHub: [github.com/BraisByte](https://github.com/BraisByte)
